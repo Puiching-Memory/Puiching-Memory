@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/puiching-memory?variant=radar)](https://ghfind.com/u/puiching-memory?ref=badge)
+[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/puiching-memory?variant=radar&lang=zh)](https://ghfind.com/u/puiching-memory?ref=badge)
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Puiching-Memory&show_icons=true&theme=transparent" alt="GitHub Stats" height="170"/>
