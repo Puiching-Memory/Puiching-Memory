@@ -39,7 +39,7 @@
 
 <h3>💼 Experience</h3>
 
-- **Algorithm Intern @ 广州磐钴智能科技有限公司** `2026.06 - 2026.09`
+- **Algorithm Intern @ 广州磐钴智能科技有限公司** `2026.06 - 2026.12`
   - Built a plugin-based **Rockchip Linux Video Codec Runtime** with a stable C ABI, dynamically probing MPP / RGA / RKNN for H.264/HEVC hardware codecs, SVT-AV1, **MLVC** neural video coding, 3× NPU super-resolution, and GB28181 PS mux/demux; verified on **RK3588 / RK3576 / RV1126B**.
   - Designed a **codec-aware multi-scale neural video super-resolution** model (single weight for ×2 / ×3 / ×4 to 1080p) conditioned on frozen MLVC QP & decoder features, trained with **TorchAO PT2E INT8 QAT** for RKNN deployment.
   - Engineered the **MLVC C++20 pipeline** (`YUV420`, recurrent GOP/DPB, `rANS`) across four isolated inference backends (`ONNX Runtime`, `libtorch`, `TensorRT`, and a self-contained **CUDA Driver API AOT** build with fused recurrent/quantization kernels).
