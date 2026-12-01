@@ -33,9 +33,9 @@
 
 <h3>🛠 Tech Stack</h3>
 <p>
-  <b>Languages:</b> C++ (C++20), Python, Rust, C, Cython, Lua, TypeScript<br/>
+  <b>Languages:</b> C++ (C++20), Python, Rust, C, C#, Cython, Lua, TypeScript<br/>
   <b>AI &amp; Inference:</b> PyTorch (QAT / DDP / LoRA), CUDA, TensorRT, ONNX Runtime, Rockchip RKNN / MPP / RGA, VLM &amp; Agent Harness (MCP)<br/>
-  <b>Media, Graphics &amp; Game:</b> Neural Video Coding (MLVC), H.264 / HEVC / AV1, Unity, Godot 4, GameMaker, Three.js (WebGL2)<br/>
+  <b>Media, Graphics &amp; Game:</b> Neural Video Coding (MLVC), H.264 / HEVC / AV1, Unity (Lua / C# / DouyinWorldSDK), Unreal Engine (Oasis UGC / Lua), Godot 4, GameMaker, Three.js (WebGL2)<br/>
   <b>Infra &amp; Tools:</b> Docker, Linux / OpenHarmony, Git, CMake, FastAPI, Qt, CI/CD
 </p>
 
@@ -75,6 +75,10 @@
 
 #### Game Dev, Engine Tooling & Game AI
 
+- **《黎明战线》(DaybreakDefenseProject)** `Unreal Engine (Oasis UGC) · Lua · 2026.11 - Present · Team Project (Tencent Code)`
+  - Core gameplay programmer & group owner (`零乘互娱UGC工作室`, 10-member team) for a day-night survival tower-defense UGC game; implemented turret building/placement collision, 9 turret types, team-shared blueprint unlock & collaborative upgrades, weapon loadout/affix attachments & shooting range, ladder/vault interaction, HUD, and GM debug tooling.
+- **《神奇大海岛》(MagicalSpiritVoyage)** `Unity · Lua (DouyinScript) · C# Editor · 2025.12 - 2026.07 · Team Project (Tencent Code)`
+  - Primary developer (130+ commits across a 7-member team) for a Douyin virtual-world game built on Unity & DouyinWorldSDK (`2.3.1 → 2.16.0`); led Lua architecture refactors (`LifetimeScope`, Lua config schema sync, FSM spirit AI), built warehouse/backpack, expedition dispatch, island travel & save systems, and wrote C# Editor compliance validators, Shader variant stripping, and Terrain optimization tools.
 - **[GameJamGStar2025 (Git竞技场)](https://github.com/Puiching-Memory/GameJamGStar2025)** `JS · FastAPI · Qwen · CosyVoice`
   - Turn-based card battle game turning 30+ Git commands into combat skills, with AI opponent, optional LLM live commentary, and TTS audio backend.
 - **[mjai](https://github.com/Puiching-Memory/mjai)** `PyTorch · ONNX · Rust/tract`
