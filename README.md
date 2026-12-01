@@ -2,7 +2,16 @@
 <h3 align="center">@梦归云帆 · 2027届本科在读 | 正在寻找算法工程 / 端侧部署 / 游戏程序实习与校招机会 · 1138663075@qq.com</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Puiching-Memory&color=orange" alt="Visitor Count" />
+  <a href="https://gitee.com/dream-to-cloud-sail">
+    <img src="https://img.shields.io/badge/Gitee-dream--to--cloud--sail-C71D23?style=flat-square&logo=gitee&logoColor=white" alt="Gitee" />
+  </a>
+  <a href="https://git.code.tencent.com/u/Puiching-Memory">
+    <img src="https://img.shields.io/badge/%E8%85%BE%E8%AE%AF%E5%B7%A5%E8%9C%82-Puiching--Memory-0052D9?style=flat-square&logo=git&logoColor=white" alt="腾讯工蜂" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Puiching-Memory&color=orange&style=flat-square" alt="Visitor Count" />
+</p>
+<p align="center">
+  <sub>部分实习研发与团队协作代码托管于 <a href="https://gitee.com/dream-to-cloud-sail">Gitee</a> 与 <a href="https://git.code.tencent.com/u/Puiching-Memory">腾讯工蜂</a></sub>
 </p>
 
 ---
